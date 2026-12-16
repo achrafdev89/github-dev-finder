@@ -1,43 +1,26 @@
-<div align="center">
+# GitHub Developer Finder
 
-# 🧭 GitHub Developer Finder
+**GitHub profile and repository analytics** · [Achraf Chibane](https://github.com/achrafdev89)
 
-### Developer intelligence, built on the GitHub API.
+Compare public developer profiles, inspect repository activity, and explore language usage. GitHub sign-in lets users save profiles for later.
 
-**Discover, analyze, and compare GitHub developers** — explore profiles, repositories, language breakdowns, and contribution activity in a premium, dark-mode dashboard.
+[Watch walkthrough](https://raw.githubusercontent.com/achrafdev89/github-dev-finder/main/assets/appdemo.gif) · [Screenshots](#screenshots)
 
-<br />
+Next.js · React · Auth.js · MongoDB · Recharts
 
-[![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-0055FF?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
-[![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/atlas)
-[![Auth.js](https://img.shields.io/badge/Auth.js-NextAuth-EB5424?style=for-the-badge&logo=auth0&logoColor=white)](https://authjs.dev/)
+## Demo
 
-<br />
+Follow the recorded search from a username to a profile, then compare two developers. The local setup below explains authentication.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-22D3EE?style=flat-square)](#-license)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7C5CFF?style=flat-square)](#)
-[![Made with ❤️](https://img.shields.io/badge/Made_with-%E2%9D%A4-rose?style=flat-square)](#-author)
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=achrafdev89.github-dev-finder)
+[![Animated GitHub Developer Finder walkthrough](assets/appdemo.gif)](https://raw.githubusercontent.com/achrafdev89/github-dev-finder/main/assets/appdemo.gif)
 
-<br />
+## Screenshots
 
-[**Live Demo**](#) · [**Report Bug**](https://github.com/achrafdev89/github-dev-finder/issues) · [**Request Feature**](https://github.com/achrafdev89/github-dev-finder/issues)
-
-</div>
-
----
-
-## ✨ Overview
-
-**GitHub Developer Finder** turns raw GitHub data into a clear, readable picture of any developer. Search a username and instantly see their language mix, top repositories, contribution activity, and key metrics — then save the ones worth remembering or put two developers side by side.
-
-Built for **recruiters** evaluating talent, **developers** learning from the best, and anyone curious about the open-source ecosystem.
-
----
+<table>
+<tr><td width="50%" valign="top"><strong>Search</strong><br/><a href="screenshots/search-page.png"><img width="100%" src="screenshots/search-page.png" alt="GitHub Developer Finder — Search"/></a></td><td width="50%" valign="top"><strong>Developer profile</strong><br/><a href="screenshots/developer-profile.png"><img width="100%" src="screenshots/developer-profile.png" alt="GitHub Developer Finder — Developer profile"/></a></td></tr>
+<tr><td width="50%" valign="top"><strong>Compare developers</strong><br/><a href="screenshots/compare-developers.png"><img width="100%" src="screenshots/compare-developers.png" alt="GitHub Developer Finder — Compare developers"/></a></td><td width="50%" valign="top"><strong>Repository explorer</strong><br/><a href="screenshots/repository-explorer.png"><img width="100%" src="screenshots/repository-explorer.png" alt="GitHub Developer Finder — Repository explorer"/></a></td></tr>
+<tr><td width="50%" valign="top"><strong>Home</strong><br/><a href="screenshots/homepage.png"><img width="100%" src="screenshots/homepage.png" alt="GitHub Developer Finder — Home"/></a></td><td width="50%" valign="top"><strong>Saved dashboard</strong><br/><a href="screenshots/dashboard.png"><img width="100%" src="screenshots/dashboard.png" alt="GitHub Developer Finder — Saved dashboard"/></a></td></tr>
+</table>
 
 ## 🚀 Features
 
@@ -57,46 +40,6 @@ Built for **recruiters** evaluating talent, **developers** learning from the bes
 | 📱 | **Responsive Design** | Mobile-first layout that scales cleanly to desktop. |
 | 🌙 | **Dark Mode** | Premium dark theme by default with glassmorphism surfaces. |
 | 🎞️ | **Framer Motion Animations** | Page transitions, scroll reveals, hover micro-interactions, and animated counters. |
-
----
-
-## 🖼️ Screenshots
-
-> Generated automatically with Playwright — see [`scripts/screenshots.js`](scripts/screenshots.js).
-
-<div align="center">
-
-### 🏠 Homepage
-<img src="screenshots/homepage.png" alt="Homepage" width="100%" />
-
-### 🔍 Search
-<img src="screenshots/search-page.png" alt="Search page" width="100%" />
-
-### 👤 Developer Profile
-<img src="screenshots/developer-profile.png" alt="Developer profile" width="100%" />
-
-### 📦 Repository Explorer
-<img src="screenshots/repository-explorer.png" alt="Repository explorer" width="100%" />
-
-### ⚖️ Compare Developers
-<img src="screenshots/compare-developers.png" alt="Compare developers" width="100%" />
-
-### 📈 Dashboard
-<img src="screenshots/dashboard.png" alt="Dashboard" width="100%" />
-
-</div>
-
----
-
-## 🎬 Demo
-
-> Recorded automatically with Playwright — see [`scripts/demo.js`](scripts/demo.js).
-
-<div align="center">
-
-<img src="assets/appdemo.gif" alt="GitHub Developer Finder demo" width="100%" />
-
-</div>
 
 ---
 
